@@ -1,3 +1,5 @@
+**Note:** This document is definitely not exhaustive as many things are really easy with some practice. Feel free to add things.
+
 # How does it works?
 
 As this software can be used to handle many campaigns **in the same time**, **in different locations** with **local customizations** (for example differents questions / steps in Barcelona and in Athens), it's fully **customizable**.
@@ -14,10 +16,43 @@ Every campaign works with the following steps:
 * At the end, supervisers can close the campaign (see [How to close campaign](#how-to-close-a-campaign))
 
 ## What is a process
+A process is an **ordered list** of _steps_. They should be done from the first one to the last one but there is no constraints on it. To be accepted in the class, all the steps have to be filled. An applicant can start working on his answers, save it and submit it later. 
+> For example, the _motivation letter_ is a step, the _Khan Academy Website is another one
+Moreover a process has some properties: a name, a deadline and a location.
+
+A step is a list of **questions**. A question is a **label**, a **type** and if the question is **mandatory** or not. The implemented types are currently:
+* _text_: it's used for text answers (more than few words), for example a motivation letter
+* _inline text_: it's used for short text answers (only few words): for example a name, a link...
+* _phone_: it's used for phone numbers
+* _date_: only used for the birthdate right now
+* _unique choice_: for multi choices questions where the applicant can select only one answer. For example a _Yes_ or _No_ question.
+
+Due to ergonomic reasons, the questions are displayed in many **pages** which contain a _name_, a _caption_ and some questions (eventually no one if you want to create a title page).
+
+> Everything here is fully customizable through the online editor (see below for an overview of the possibilities)
+
+A process can be in three status:
+* _draft_: it means that it can be fully edited online **BUT** the applicants cannot see it and cannot apply to it.
+* _open_: it means that everybody can apply **BUT** nothing can be edited anymore. This is really important, we don't want to allow to change the questions during the process. 
+* _closed_: process after his deadline
 
 ## How to make a draft
 
+To create a process it can be done from scratch or by making a copy of an existing (draft, open or closed) process. Everything is customizable in the online editor: steps, pages and questions can be created, inserted or moved. 
+> Be careful, nothing is saved automatically, please think of saving your edits regularly. Once it's saved, nothing can be undo. If you edit it in two computers in the same time, it cannot work (but you can work on different processes in the same time, of course).
+
+New possibilities could be developed if needed:
+* download a process into a text file 
+* upload a process from a text file
+
+Every page caption is formatted by HTML. It means that you can add links (with `<a href='google.gr' target='_blank'>Google</a>` ), change the font (bold with `<b>bold</b>` or italic with `<i>italic</i>`), add new lines (with `<br/>`) or even change the css or the JS.
+
 ## How to test a process
+
+If there are no easy way to do it right now, the good way to it is the following:
+1. Open the process (it means _changing the status of the process to open_)
+2. Try to apply into this process and see how it works. 
+3. As you cannot edit an opened process, you duplicate it, do your modifications on the new process and delete the old one.
 
 ## How to open a process
 Once a process is opened, it cannot be edited anymore (see above how to edit it if you have to do it). Please check the points below before launching a new campaign
@@ -26,10 +61,13 @@ Once a process is opened, it cannot be edited anymore (see above how to edit it 
 - [ ] Check the **deadline**: it appears on the _summary page_ of every student and nobody can apply after the deadline  
 
 ## How to apply
+(todo)
 
 ## How to answer
+(todo)
 
 ## How to monitor a campaign
+(todo)
 
 ## How to close a campaign
-
+(todo)
